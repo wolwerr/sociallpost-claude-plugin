@@ -10,5 +10,19 @@
   "homepage": "https://sociallpost.com/about",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://sociallpost.com/privacy"
+  "privacyPolicyUrl": "https://sociallpost.com/privacy",
+  "supportUrl": "https://sociallpost.com/about",
+  "termsOfServiceUrl": "https://sociallpost.com/terms",
+  "repository": "https://github.com/wolwerr/sociallpost-claude-plugin",
+  "keywords": [
+    "social media",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "x",
+    "scheduling",
+    "publishing",
+    "captions",
+    "drafts"
+  ]
 }
