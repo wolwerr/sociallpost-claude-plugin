@@ -1,0 +1,12 @@
+{
+  "name": "sociallpost",
+  "displayName": "SociallPost",
+  "version": "1.0.2",
+  "description": "Create, manage, and publish social content with SociallPost: captions, images, videos, drafts, schedules and publishing to connected networks.",
+  "author": {
+    "name": "Ricardo Luis Machado",
+    "url": "https://sociallpost.com"
+  },
+  "homepage": "https://sociallpost.com/about",
+  "license": "MIT"
+}
