@@ -8,5 +8,7 @@
     "url": "https://sociallpost.com"
   },
   "homepage": "https://sociallpost.com/about",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://sociallpost.com/privacy"
 }
