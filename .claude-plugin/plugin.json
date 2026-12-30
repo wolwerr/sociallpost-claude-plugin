@@ -1,8 +1,8 @@
 {
   "name": "sociallpost",
   "displayName": "SociallPost",
-  "version": "1.0.2",
-  "description": "Create, manage, and publish social content with SociallPost: captions, images, videos, drafts, schedules and publishing to connected networks.",
+  "version": "1.0.3",
+  "description": "Manage your own social accounts with SociallPost: captions, drafts, schedules, publishing after your confirmation, and post status across Instagram, Threads, TikTok, LinkedIn and X.",
   "author": {
     "name": "Ricardo Luis Machado",
     "url": "https://sociallpost.com"
@@ -17,6 +17,7 @@
   "keywords": [
     "social media",
     "instagram",
+    "threads",
     "tiktok",
     "linkedin",
     "x",
